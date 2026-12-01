@@ -2,3 +2,4 @@
 .DS_Store
 server/var/cache/
 server/vendor/
+**/node_modules
